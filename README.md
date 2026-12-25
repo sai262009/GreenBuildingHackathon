@@ -66,7 +66,7 @@ flowchart LR
 Needs Python 3.10+ and an internet connection (Three.js and fonts load from CDNs).
 
 ```bash
-git clone https://github.com/<your-username>/GreenBuildingHackathon.git
+git clone https://github.com/sai262009/GreenBuildingHackathon.git
 cd GreenBuildingHackathon/building
 
 python -m venv .venv
